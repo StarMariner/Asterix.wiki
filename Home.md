@@ -1,7 +1,6 @@
 # Asterix 
 ## Web list Audio Player
 What it looks like on an FTP directory.
-Http://starmariner.co.uk/git_media/Responsive_player.jpg
-
+![](https://drive.google.com/file/d/19j0HjFwspgW-_UXy3qTye_chIfiwwm0B/view?usp=sharing)
 Drop the php into the MP3 folder. Asterix scans for mp3's and prepares a mediaplayer for each file found.
-Http://starmariner.co.uk/git_media/Asterix_Player_FTP.jpg
+![](https://drive.google.com/file/d/1sGCw85SRuAhOm-Z17L05Te00jFftRwaF/view?usp=sharing)
